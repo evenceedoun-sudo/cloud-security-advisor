@@ -1,3 +1,6 @@
+// Copyright 2026 Kayode Edoun
+// Root layout: fonts, page metadata, Speed Insights, and Web Vitals reporting.
+
 import type { Metadata } from "next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { WebVitals } from "./web-vitals";

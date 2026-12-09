@@ -1,4 +1,6 @@
 // Copyright 2026 Kayode Edoun
+// Home page: the finding form, sample loader, and the AI analysis results.
+
 "use client";
 
 import { useEffect, useState } from "react";

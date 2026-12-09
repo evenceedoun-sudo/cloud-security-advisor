@@ -1,3 +1,6 @@
+// Copyright 2026 Kayode Edoun
+// Client component that reports Core Web Vitals to /api/vitals.
+
 "use client";
 import { useReportWebVitals } from "next/web-vitals";
 

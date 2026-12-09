@@ -1,15 +1,12 @@
 // Copyright 2026 Kayode Edoun
-
-/**
- * POST /api/analyze — server-side analysis endpoint.
- *
- * Receives one cloud security finding from the UI, rejects oversized or
- * malformed requests, validates the body against a strict Zod schema, and
- * sends it to the model through the Vercel AI SDK and AI Gateway. The model
- * must return a structured analysis that matches `analysisSchema`; anything
- * else becomes a clean error. API keys stay on the server and are never
- * exposed to the browser.
- */
+// POST /api/analyze — server-side analysis endpoint.
+//
+// Receives one cloud security finding from the UI, rejects oversized or
+// malformed requests, validates the body against a strict Zod schema, and
+// sends it to the model through the Vercel AI SDK and AI Gateway. The model
+// must return a structured analysis that matches `analysisSchema`; anything
+// else becomes a clean error. API keys stay on the server and are never
+// exposed to the browser.
 
 import { APICallError, generateText, NoObjectGeneratedError, Output } from "ai";
 import { analysisSchema, findingSchema } from "@/lib/analysis";
