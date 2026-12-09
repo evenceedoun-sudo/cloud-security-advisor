@@ -1,13 +1,10 @@
 // Copyright 2026 Kayode Edoun
-
-/**
- * POST /api/vitals — receives one Core Web Vital from the browser.
- *
- * The free Speed Insights tier only shows the Real Experience Score, so the
- * page reports each metric (LCP, INP, CLS, FCP, TTFB) here and this route
- * writes one structured log line per metric. Read them in Runtime Logs by
- * searching for "web-vital". Nothing is stored and nothing is returned.
- */
+// POST /api/vitals — receives one Core Web Vital from the browser.
+//
+// The free Speed Insights tier only shows the Real Experience Score, so the
+// page reports each metric (LCP, INP, CLS, FCP, TTFB) here and this route
+// writes one structured log line per metric. Read them in Runtime Logs by
+// searching for "web-vital". Nothing is stored and nothing is returned.
 
 import { z } from "zod";
 
